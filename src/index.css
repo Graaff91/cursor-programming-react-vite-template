@@ -3,3 +3,12 @@
 @theme {
   /* Customize theme values here if needed */
 }
+
+html, body, #root {
+  background-color: #0000FF;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
